@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClenorX Foundation - Digital Contact Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        
+        .card {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        .logo {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        
+        h1 {
+            color: #2563eb;
+            margin-bottom: 0.5rem;
+            font-size: 2rem;
+        }
+        
+        .tagline {
+            color: #64748b;
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+        
+        .contact-info {
+            text-align: left;
+            margin: 2rem 0;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            margin: 0.5rem 0;
+            background: #f8fafc;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-item:hover {
+            background: #e0f2fe;
+            transform: translateX(5px);
+        }
+        
+        .contact-item i {
+            width: 40px;
+            font-size: 1.5rem;
+            color: #2563eb;
+        }
+        
+        .contact-item a {
+            color: #334155;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .contact-item a:hover {
+            color: #2563eb;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin: 2rem 0;
+        }
+        
+        .social-link {
+            width: 50px;
+            height: 50px;
+            background: #2563eb;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            background: #1d4ed8;
+            transform: translateY(-5px);
+        }
+        
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: #f59e0b;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            background: #d97706;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(245, 158, 11, 0.3);
+        }
+        
+        .mission {
+            background: #f0f9ff;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            border-left: 4px solid #2563eb;
+        }
+        
+        .mission h3 {
+            color: #2563eb;
+            margin-bottom: 0.5rem;
+        }
+        
+        .mission p {
+            color: #334155;
+            line-height: 1.6;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .cta-button {
+                display: none;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="card">
+        <div class="logo">
+            <img src="logo.png" alt="ClenorX Foundation Logo">
+        </div>
+        
+        <h1>ClenorX Foundation</h1>
+        <p class="tagline">Empowering Through Financial Literacy</p>
+        
+        <div class="mission">
+            <h3>Our Mission</h3>
+            <p>Building financial awareness among children and Self-Help Groups in rural and Tier 3 communities.</p>
+        </div>
+        
+        <div class="contact-info">
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Devaraj Aras Nagar, Opposite to Marikamba Temple, Shikartipura - 577427</span>
+            </div>
+            
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <a href="tel:9743085298">9743085298</a> | 
+                <a href="tel:9591601735">95916 01735</a>
+            </div>
+            
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:clenorxfoundation30@gmail.com">clenorxfoundation30@gmail.com</a>
+            </div>
+        </div>
+        
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/pavan-m-naik-44b53b143" class="social-link" target="_blank" title="Pavan M Naik - LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/praveena-k-69073337b/" class="social-link" target="_blank" title="Praveena K - LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+        
+        <a href="index.html" class="cta-button">Visit Our Website</a>
+        
+        <p style="margin-top: 2rem; color: #64748b; font-size: 0.9rem;">
+            <strong>Programs:</strong> School Financial Literacy • Digital Banking Awareness • Rural Financial Camps
+        </p>
+    </div>
+</body>
+</html>

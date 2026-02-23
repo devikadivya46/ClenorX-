@@ -1,0 +1,12 @@
+# Robots.txt for ClenorX Foundation Website
+# This file tells search engine crawlers which pages to index
+
+User-agent: *
+Disallow: /admin/
+Disallow: /private/
+
+# Allow all other pages
+Allow: /
+
+# Sitemap location (update with your actual domain)
+# Sitemap: https://www.yourwebsite.com/sitemap.xml
