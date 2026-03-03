@@ -142,11 +142,6 @@ When you have impact data ready, update the `.impact-content` section in `index.
 ## 🤝 Support & Contact
 
 For questions or support:
-- **Email:** clenorxfoundation30@gmail.com
-- **Phone:** 9743085298, 95916 01735
-- **Address:** Devaraj Aras Nagar, Opposite to Marikamba Temple, Shikartipura - 577427
-
-## 📄 License
 
 This website is created for ClenorX Foundation. All rights reserved.
 

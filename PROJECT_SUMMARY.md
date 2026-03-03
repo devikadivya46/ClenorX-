@@ -277,11 +277,11 @@ Tested and working on:
 **Address:**
 Devaraj Aras Nagar
 Opposite to Marikamba Temple
-Shikartipura - 577427
+Shikaripura - 577427
 
 **Phone:**
 - 9743085298
-- 95916 01735
+- 9591601735
 
 **Email:**
 clenorxfoundation30@gmail.com

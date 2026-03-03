@@ -9,6 +9,7 @@ const navLinks = document.querySelectorAll('.nav-link');
 if (navToggle) {
     navToggle.addEventListener('click', () => {
         navMenu.classList.toggle('active');
+        navToggle.classList.toggle('open');
     });
 }
 
@@ -16,6 +17,7 @@ if (navToggle) {
 navLinks.forEach(link => {
     link.addEventListener('click', () => {
         navMenu.classList.remove('active');
+        navToggle.classList.remove('open');
     });
 });
 
@@ -77,29 +79,26 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // =========================================
-// SCROLL ANIMATIONS
+// SCROLL SLIDE ANIMATIONS
 // =========================================
-const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -100px 0px'
-};
-
-const observer = new IntersectionObserver((entries) => {
+const revealObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
-            entry.target.style.opacity = '1';
-            entry.target.style.transform = 'translateY(0)';
+            entry.target.classList.add('active');
+            revealObserver.unobserve(entry.target);
         }
     });
-}, observerOptions);
+}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
 
-// Observe all sections for fade-in animation
-const sections = document.querySelectorAll('section');
-sections.forEach(section => {
-    section.style.opacity = '0';
-    section.style.transform = 'translateY(30px)';
-    section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-    observer.observe(section);
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+// Stagger children of .reveal-stagger containers
+document.querySelectorAll('.reveal-stagger').forEach(container => {
+    Array.from(container.children).forEach((child, i) => {
+        child.classList.add('reveal', 'slide-up');
+        child.style.transitionDelay = (i * 0.13) + 's';
+        revealObserver.observe(child);
+    });
 });
 
 // =========================================
